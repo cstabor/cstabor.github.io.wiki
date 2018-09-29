@@ -5,6 +5,7 @@
 # linux
 
 * [perl 软件包安装](https://github.com/cstabor/cstabor.github.io/wiki/perl-%E8%BD%AF%E4%BB%B6%E5%8C%85%E5%AE%89%E8%A3%85)
+* [bashrc alias](https://github.com/cstabor/cstabor.github.io/wiki/.bashrc-alias)
 
 # php
 
